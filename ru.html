@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Low-poly Roblox props и R15-анимация — ассет-пак</title>
+<style>
+  :root { --bg:#101317; --card:#191d23; --line:#262c34; --text:#e8ecf2; --muted:#97a3b2;
+           --accent:#7fc8ff; --ok:#58d68d; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text);
+         font:16px/1.55 "Segoe UI", Roboto, Arial, sans-serif; }
+  header { padding:44px 28px 20px; border-bottom:1px solid var(--line);
+            background:linear-gradient(180deg,#16202b,var(--bg)); }
+  h1 { margin:0 0 10px; font-size:30px; letter-spacing:-0.4px; }
+  h1 span { color:var(--accent); }
+  .lead { margin:0; max-width:780px; color:var(--muted); }
+  .badges { display:flex; flex-wrap:wrap; gap:8px; margin:18px 0 0; }
+  .badge { font-size:13px; padding:5px 11px; border-radius:999px; border:1px solid var(--line);
+            color:var(--muted); background:#141a21; }
+  .badge.ok { color:var(--ok); border-color:#23543a; }
+  main { padding:26px 28px 60px; }
+  h2 { font-size:21px; margin:36px 0 4px; }
+  .sub { color:var(--muted); margin:0 0 18px; font-size:14px; }
+  .grid { display:grid; gap:18px; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; overflow:hidden; }
+  .shot { display:block; aspect-ratio:1; background:
+           repeating-conic-gradient(#20262e 0% 25%,#1a1f26 0% 50%) 50% / 22px 22px; }
+  .shot img { width:100%; height:100%; object-fit:contain; }
+  .body { padding:14px 16px 18px; }
+  .row { display:flex; align-items:baseline; justify-content:space-between; gap:10px; }
+  h3 { font-size:17px; margin:0; }
+  .price { color:var(--ok); font-weight:700; }
+  .body p { color:var(--muted); font-size:14px; margin:6px 0 12px; }
+  .specs { margin:0; display:grid; gap:4px; font-size:13px; }
+  .specs div { display:flex; justify-content:space-between; gap:12px;
+                border-top:1px dashed var(--line); padding-top:4px; }
+  .specs dt { color:var(--muted); }
+  .specs dd { margin:0; text-align:right; }
+  a { color:var(--accent); }
+  .wide { grid-column:1 / -1; }
+  .rig { display:grid; gap:18px; grid-template-columns:1fr 1fr; }
+  .rig figure { margin:0; background:var(--card); border:1px solid var(--line);
+                 border-radius:12px; padding:10px; }
+  .rig img { width:100%; border-radius:8px; background:repeating-conic-gradient(#20262e 0% 25%,#1a1f26 0% 50%) 50% / 22px 22px; }
+  table { border-collapse:collapse; width:100%; font-size:14px; margin:10px 0 0; }
+  th, td { text-align:left; padding:8px 10px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { color:var(--muted); font-weight:600; }
+  footer { padding:26px 28px 50px; border-top:1px solid var(--line); color:var(--muted); font-size:14px; }
+  code { background:#141a21; border:1px solid var(--line); padding:1px 6px; border-radius:6px; font-size:13px; }
+  @media (max-width:700px) { .rig { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Low-poly <span>Roblox</span> пропсы + R15-анимация</h1>
+  <p class="lead">Готовый набор под карты, лут и декорации. Все модели сгенерированы параметрическими
+  Blender-скриптами: аккуратная низкая полигональность, отдельные материалы на детали, без внешних
+  текстур. Формат — glTF 2.0 (.glb) и FBX.</p>
+  <div class="badges">
+    <span class="badge ok">6/6 файлов прошли структурную валидацию</span>
+    <span class="badge ok">6/6 файлов повторно открыты сторонним glTF-импортёром</span>
+    <span class="badge">964 трис на весь набор пропсов</span>
+    <span class="badge">1 unit = 1 stud</span>
+    <span class="badge">лицензия: использование в своих играх, без перепродажи пака</span>
+  </div>
+</header>
+
+<main>
+  <h2>Пропсы</h2>
+  <p class="sub">Пять отдельных моделей. У каждой — .glb, .fbx и превью 800×800 на прозрачном фоне.</p>
+  <div class="grid">
+
+      <article class="card">
+        <a class="shot" href="previews/crate.png" target="_blank"><img src="previews/crate.png" alt="Ящик-сундук"></a>
+        <div class="body">
+          <div class="row"><h3>Ящик-сундук</h3><span class="price">$4</span></div>
+          <p>Деревянный сундук с металлическими полосами и крышкой. Лут-контейнер, склад, подвал.</p>
+          <dl class="specs">
+            <div><dt>Треугольники</dt><dd>156</dd></div>
+            <div><dt>Габариты, studs</dt><dd>3.20 × 2.15 × 2.26</dd></div>
+            <div><dt>Материалы</dt><dd>3</dd></div>
+            <div><dt>Файлы</dt><dd><a href="assets/Crate.glb">.glb 11 КБ</a> ·
+              <a href="assets/Crate.fbx">.fbx 18 КБ</a></dd></div>
+          </dl>
+        </div>
+      </article>
+      <article class="card">
+        <a class="shot" href="previews/barrel.png" target="_blank"><img src="previews/barrel.png" alt="Бочка"></a>
+        <div class="body">
+          <div class="row"><h3>Бочка</h3><span class="price">$3</span></div>
+          <p>Двенадцатигранная бочка с обручами. Снабжение, таверна, порт.</p>
+          <dl class="specs">
+            <div><dt>Треугольники</dt><dd>220</dd></div>
+            <div><dt>Габариты, studs</dt><dd>1.95 × 2.20 × 1.95</dd></div>
+            <div><dt>Материалы</dt><dd>2</dd></div>
+            <div><dt>Файлы</dt><dd><a href="assets/Barrel.glb">.glb 9 КБ</a> ·
+              <a href="assets/Barrel.fbx">.fbx 18 КБ</a></dd></div>
+          </dl>
+        </div>
+      </article>
+      <article class="card">
+        <a class="shot" href="previews/lamppost.png" target="_blank"><img src="previews/lamppost.png" alt="Фонарный столб"></a>
+        <div class="body">
+          <div class="row"><h3>Фонарный столб</h3><span class="price">$5</span></div>
+          <p>Столб с кронштейном и светящимся плафоном (эмиссия в материале). Ночной город.</p>
+          <dl class="specs">
+            <div><dt>Треугольники</dt><dd>240</dd></div>
+            <div><dt>Габариты, studs</dt><dd>1.95 × 10.72 × 1.04</dd></div>
+            <div><dt>Материалы</dt><dd>2</dd></div>
+            <div><dt>Файлы</dt><dd><a href="assets/LampPost.glb">.glb 14 КБ</a> ·
+              <a href="assets/LampPost.fbx">.fbx 18 КБ</a></dd></div>
+          </dl>
+        </div>
+      </article>
+      <article class="card">
+        <a class="shot" href="previews/tree.png" target="_blank"><img src="previews/tree.png" alt="Дерево"></a>
+        <div class="body">
+          <div class="row"><h3>Дерево</h3><span class="price">$5</span></div>
+          <p>Хвойное дерево, три яруса кроны, корневые наплывы. Лес, окраина, декор.</p>
+          <dl class="specs">
+            <div><dt>Треугольники</dt><dd>188</dd></div>
+            <div><dt>Габариты, studs</dt><dd>6.01 × 11.40 × 5.92</dd></div>
+            <div><dt>Материалы</dt><dd>3</dd></div>
+            <div><dt>Файлы</dt><dd><a href="assets/Tree.glb">.glb 11 КБ</a> ·
+              <a href="assets/Tree.fbx">.fbx 19 КБ</a></dd></div>
+          </dl>
+        </div>
+      </article>
+      <article class="card">
+        <a class="shot" href="previews/stoneblock.png" target="_blank"><img src="previews/stoneblock.png" alt="Каменный блок"></a>
+        <div class="body">
+          <div class="row"><h3>Каменный блок</h3><span class="price">$3</span></div>
+          <p>Валун с мшистой шапкой. Скалы, развалины, подпорные стены.</p>
+          <dl class="specs">
+            <div><dt>Треугольники</dt><dd>160</dd></div>
+            <div><dt>Габариты, studs</dt><dd>3.34 × 2.24 × 2.71</dd></div>
+            <div><dt>Материалы</dt><dd>2</dd></div>
+            <div><dt>Файлы</dt><dd><a href="assets/StoneBlock.glb">.glb 14 КБ</a> ·
+              <a href="assets/StoneBlock.fbx">.fbx 20 КБ</a></dd></div>
+          </dl>
+        </div>
+      </article>
+  </div>
+
+  <h2>Пак целиком</h2>
+  <p class="sub">Все пять пропсов одним лотом — дешевле, чем по отдельности.</p>
+  <div class="grid">
+    <article class="card wide"><div class="body">
+      <div class="row"><h3>Props Pack — 5 моделей</h3><span class="price">$19</span></div>
+      <p>964 треугольников суммарно, 0.06 МБ, все .glb + .fbx + превью.
+      Исходные Blender-скрипты прилагаются — размеры и цвета правятся под свою карту.</p>
+    </div></article>
+  </div>
+
+  <h2>R15-анимация</h2>
+  <p class="sub">Риг по стандарту R15 (15 костей тела + корень), два клипа по 24 кадра / 30 fps.
+  Жёсткий скиннинг «одна кость на часть» — как Motor6D, без резины.</p>
+  <div class="rig">
+    <figure><img src="previews/r15_walk.gif" alt="Ходьба, 24 кадра">
+      <p class="sub" style="margin:10px 0 0">Walk, 0,8 с, профиль</p></figure>
+    <figure><img src="previews/r15_idle.png" alt="Idle, стартовая поза">
+      <p class="sub" style="margin:10px 0 0">Idle, стартовая поза</p></figure>
+    <figure><img src="previews/r15_walk_contact.png" alt="Walk, кадр контакта">
+      <p class="sub" style="margin:10px 0 0">Walk, кадр контакта</p></figure>
+    <figure><img src="previews/r15_walk_pass.png" alt="Walk, кадр прохода">
+      <p class="sub" style="margin:10px 0 0">Walk, кадр прохода</p></figure>
+  </div>
+  <div class="grid" style="margin-top:18px">
+    <article class="card wide"><div class="body">
+      <div class="row"><h3>R15 Idle + Walk</h3><span class="price">$24</span></div>
+      <p>Оба клипа в одном .glb как две отдельные glTF-анимации: <b>Idle, Walk</b>
+      (Idle 0.80 с, Walk 0.80 с). Скелет — 16 кости, тело-манекен 180 трис.
+      Плюс .fbx с запечёнными NLA-полосами.</p>
+      <dl class="specs">
+        <div><dt>Файлы</dt><dd><a href="assets/R15_IdleWalk.glb">.glb 45 КБ</a> ·
+          <a href="assets/R15_IdleWalk.fbx">.fbx 219 КБ</a></dd></div>
+        <div><dt>Длительность</dt><dd>0,8 с на клип, петля</dd></div>
+        <div><dt>Кости</dt><dd>Root, LowerTorso, UpperTorso, Head, по 3 на руку и ногу</dd></div>
+      </dl>
+    </div></article>
+  </div>
+
+  <h2>Как проверено</h2>
+  <p class="sub">Не «на глаз»: каждый файл прогнан двумя независимыми проверками.</p>
+  <table>
+    <tr><th>Проверка</th><th>Что смотрит</th><th>Результат</th></tr>
+    <tr><td>Собственный GLB-парсер</td><td>магия <code>glTF</code>, версия 2, длина заголовка = размер
+      файла, границы bufferView, наличие POSITION/NORMAL/индексов/материала, skin + inverseBindMatrices,
+      длительность анимаций</td><td>6/6 PASS</td></tr>
+    <tr><td>Обратный импорт в Blender</td><td>файл реально открывается сторонним glTF-импортёром,
+      треугольники совпадают с исходником, у рига живы скелет и оба клипа</td><td>6/6 REIMPORT_OK</td></tr>
+  </table>
+  <p class="sub" style="margin-top:14px">Манекен на превью серый намеренно — чтобы читалась поза, а не текстура.</p>
+</main>
+
+<footer>
+  Пак собран скриптами Blender (Cycles, 800×800, прозрачный фон). Импорт в Roblox Studio — через Import 3D.
+  Вопросы и заказы — Discord. Цены в USD, по одному пропсу $3–6.
+</footer>
+</body>
+</html>
